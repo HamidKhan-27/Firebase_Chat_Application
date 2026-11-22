@@ -16,7 +16,7 @@
         </div>
 
         <div class="header-actions">
-          <span class="onlin-status">
+          <span class="online-status">
             <span class="status-dot"></span>
             Online
           </span>
@@ -34,7 +34,7 @@
             <span id="usersCount">(0)</span>
           </div>
 
-          <div class="users-list" id="usersList">
+          <div class="user-list" id="usersList">
             <p class="loading-text">Loading users...</p>
           </div>
 
@@ -48,6 +48,15 @@
         <main class="chat-section">
           <!-- Selected User Header -->
           <div class="selected-user-header" id="selectedUserHeader">
+            <button
+              type="button"
+              id="backToUsersBtn"
+              class="back-btn"
+              aria-label="Back to users"
+            >
+              ←
+            </button>
+
             <div>
               <h3>Select a user</h3>
               <p>Start Your conversation</p>

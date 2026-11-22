@@ -166,7 +166,21 @@ async function selectUser(user, selectedCard) {
   loadMessages(currentChatId);
 
   console.log("Selected User:", selectedUser);
+
+  // Mobile par chat screen open karna
+  if (window.innerWidth <= 767) {
+    document.querySelector(".users-sidebar").classList.add("mobile-hidden");
+    document.querySelector(".chat-section").classList.add("mobile-active");
+  }
 }
+
+const backToUsersBtn = document.getElementById("backToUsersBtn");
+
+backToUsersBtn.addEventListener("click", () => {
+  document.querySelector(".users-sidebar").classList.remove("mobile-hidden");
+
+  document.querySelector(".chat-section").classList.remove("mobile-active");
+});
 
 function displayMessage(message, messageId) {
   const messageContainer = document.getElementById("messageContainer");

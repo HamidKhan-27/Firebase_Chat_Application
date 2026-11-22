@@ -176,7 +176,7 @@ input {
   font-weight: 600;
 }
 
-.users-heading sapn {
+.users-heading span {
   font-size: 15px;
   color: var(--text-muted);
 }
@@ -472,7 +472,7 @@ input {
 }
 
 /* Message text */
-.meesage-text {
+.message-text {
   margin: 0;
   font-size: 14px;
   line-height: 1.5;
@@ -484,4 +484,94 @@ input {
   margin-top: 5px;
   font-size: 10px;
   opacity: 0.75;
+}
+
+.back-btn {
+  display: none;
+}
+
+/* Mobile Navigation */
+
+@media (max-width: 767px) {
+  body {
+    padding: 0;
+    align-items: stretch;
+  }
+
+  .chat-header {
+    height: 65px;
+    padding: 0 15px;
+  }
+
+  .logo-section {
+    gap: 8px;
+  }
+
+  .logo-section img {
+    width: 38px;
+    height: 38px;
+  }
+
+  .logo-section h2 {
+    font-size: 21px;
+  }
+
+  .header-actions {
+    gap: 12px;
+  }
+
+  .online-status {
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .status-dot {
+    width: 9px;
+    height: 9px;
+  }
+
+  .logout-btn {
+    font-size: 12px;
+    padding: 8px 0 8px 12px;
+  }
+
+  .chat-container {
+    height: 100vh;
+    min-height: 0;
+    border-radius: 0;
+  }
+
+  .chat-main {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .users-sidebar {
+    width: 100%;
+    height: 100%;
+  }
+
+  .chat-section {
+    display: none;
+    width: 100%;
+    height: 100%;
+  }
+
+  .users-sidebar.mobile-hidden {
+    display: none;
+  }
+
+  .chat-section.mobile-active {
+    display: flex;
+  }
+
+  .back-btn {
+    display: block;
+    border: none;
+    background: transparent;
+    color: var(--primary-color);
+    font-size: 28px;
+    cursor: pointer;
+    margin-right: 15px;
+  }
 }
